@@ -1,1 +1,1 @@
-Trying to create conflicts using 2 branches
+Conflict created and resolved
